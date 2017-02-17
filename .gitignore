@@ -1,4 +1,3 @@
-.env
 *.zip
 ._*
 /vendor
@@ -13,3 +12,4 @@ Homestead.yaml
 composer.develop.json
 composer.develop.lock
 composer.lock
+config.bat
